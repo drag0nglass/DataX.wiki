@@ -5,7 +5,11 @@
 - Python(推荐Python2.6.X)
 - Apache Maven 3.x (Compile DataX)
 ## 一、工具下载以及部署
-- 方法一、直接下载DataX工具包(如果仅是使用，推荐直接下载)：DataX下载地址
+- 方法一、直接下载DataX工具包(如果仅是使用，推荐直接下载)：
+
+DataX下载地址:
+
+[https://datax-opensource.oss-cn-hangzhou.aliyuncs.com/datax.tar.gz](https://datax-opensource.oss-cn-hangzhou.aliyuncs.com/datax.tar.gz)
 
 下载后解压至本地某个目录，修改权限为755，进入bin目录，即可运行样例同步作业：
 ```shell
